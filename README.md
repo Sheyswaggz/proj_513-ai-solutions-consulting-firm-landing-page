@@ -1,0 +1,2 @@
+# proj_513-ai-solutions-consulting-firm-landing-page
+A professional landing page website for a software consulting firm specializing in AI solutions. The site will showcase the company's expertise, services, and portfolio to attract potential clients and establish credibility in the AI consulting market. The landing page should effectively communicate the firm's value proposition and encourage visito
